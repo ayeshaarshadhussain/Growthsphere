@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GrowSphere – Personal Growth Report</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1 class="glow-text">🌱 GrowSphere</h1>
+    <p class="subtitle">Your personal growth starts here.</p>
+
+    <form id="growthForm">
+      <label>Name:</label>
+      <input type="text" id="name" required />
+
+      <label>Productivity (1–10):</label>
+      <input type="number" id="productivity" min="1" max="10" required />
+
+      <label>Mood Level (1–10):</label>
+      <input type="number" id="mood" min="1" max="10" required />
+
+      <label>Daily Habits Followed (%):</label>
+      <input type="number" id="habits" min="0" max="100" required />
+
+      <button type="submit" class="glow-btn">Generate Report</button>
+    </form>
+
+    <div id="report" class="report-box hidden">
+      <h2>Your Growth Report 🌟</h2>
+      <p id="output"></p>
+    </div>
+  </div>
+
+  <!-- Make sure this is at the END -->
+  <script src="script.js"></script>
+</body>
+</html>
